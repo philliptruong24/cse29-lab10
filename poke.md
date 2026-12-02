@@ -8,7 +8,7 @@
 - Salmon
 - Yellowtail
 
-## Mix-ins
+## Sides
 - Crab meat
 - Avocado
 - Seaweed salad
@@ -17,7 +17,6 @@
 - White onions
 
 ## Sauces
-- Regular sauce
 - House ponzu
 - Sesame oil
 - Chili oil
@@ -29,7 +28,7 @@
 - Furikake
 - Masago
 
-Example poke bowl
+Example Poke Bowl
 
 ![Poke bowl](./poke.jpg)
 
