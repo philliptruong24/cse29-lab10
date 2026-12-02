@@ -1,9 +1,9 @@
-hello i am a cs student at ucsd and my name is phillip truong
+My name is Phillip Truong, and I am a CS student at UCSD.
 
-**i really like poke**
+**I really like poke.**
 
-*one of my favorite spots where I am from is Uroko Cafe*
+*One of my favorite spots where I am from is Uroko Cafe.*
 
-[Check out Uroko Cafe Poke](https://www.urokopoke.com/home/)
+[Check out Uroko Cafe Poke!](https://www.urokopoke.com/home/)
 
-[My poke order](./poke.html)
+[My Ideal Poke Order](./poke.html)
